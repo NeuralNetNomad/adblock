@@ -8,3 +8,4 @@
 !
 ||ueiwsp.com^
 ||NL.nextlgsdp.com^
+||discovery.meethue.com^
