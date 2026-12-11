@@ -1,0 +1,10 @@
+[Adblock Plus]
+! Title: Dennis' custom dns block list
+! Expires: 8 hours
+! Last modified: 11 Dec 2026 10:45 UTC
+! Version: 2026.1211.1045.01
+! Syntax: AdBlock
+! Number of entries: 2
+!
+||ueiwsp.com^
+||NL.nextlgsdp.com^
